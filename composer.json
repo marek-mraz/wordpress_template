@@ -9,7 +9,7 @@
         }
     ],
     "require": {
-        "composer/installers": "2.3.0",
+        "composer/installers": "2.4.0",
         "wpackagist-plugin/cache-enabler": "1.8.17",
         "wpackagist-plugin/daggerhart-openid-connect-generic": "3.11.3",
         "wpackagist-plugin/lightbox-photoswipe": "5.13.0",
