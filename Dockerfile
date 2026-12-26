@@ -1,17 +1,17 @@
 # --- build stage: composer-managed plugins + release zips (nothing else ships)
-FROM composer:2.10.3@sha256:af98f42dfff7c68ba8d53c2164fd9fde1087b7d449514baa38c418b1f6bc4bac AS build
+FROM composer:2.11.3@sha256:7300b1d7254fa3d1db0d6b30f006f7898fc768f28db6720607cb66e59566032f AS build
 WORKDIR /build
 COPY composer.json composer.lock ./
 RUN composer install --no-dev --no-scripts --no-autoloader --no-interaction
 
 # MCP Adapter — GitHub release zip (pinned + checksummed). 0.7.1 carries the
 # session-storage security fix (WordPress/mcp-adapter#386) that 0.5.0 lacks.
-ADD --checksum=sha256:c8bc28f83d3c39beffa2add4f6becc0b1ae54097df433697d1dbe6520a80d769 \
-    https://github.com/WordPress/mcp-adapter/releases/download/v0.7.1/mcp-adapter.zip /tmp/mcp.zip
+ADD --checksum=sha256:b545c691a04644d8e938a24d6995881ec9a7bf256a2078502f7f258cd9ef147f \
+    https://github.com/WordPress/mcp-adapter/releases/download/v0.7.4/mcp-adapter.zip /tmp/mcp.zip
 RUN unzip -q /tmp/mcp.zip -d wp-content/plugins/
 
 # --- runtime
-FROM wordpress:7.1.3-php8.5-apache@sha256:574ea6f58239fba5fc95fe22e03683777259534498ab8e0ea3f6f176a9d620d1
+FROM wordpress:7.1.5-php8.5-apache@sha256:d06359ad3dd77b89e3f49f4ab633222b5367a81d63d4bdf02013b94442147674
 
 # Security updates newer than the base image; drop the compiler toolchain the
 # php image keeps for docker-php-ext-install and ghostscript (only used for PDF
