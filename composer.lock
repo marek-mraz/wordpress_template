@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "fc6d50fa3a031590dc18a985ff7c986d",
+    "content-hash": "977de459f009923c84615f8fc6a35d9a",
     "packages": [
         {
             "name": "composer/installers",
@@ -145,8 +145,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-14T08:57:49+00:00",
-            "published-time": "2026-12-14T08:58:49+00:00"
+            "time": "2026-12-14T08:57:49+00:00"
         },
         {
             "name": "wpackagist-plugin/cache-enabler",
@@ -186,15 +185,15 @@
         },
         {
             "name": "wpackagist-plugin/lightbox-photoswipe",
-            "version": "5.25.3",
+            "version": "5.25.4",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/lightbox-photoswipe/",
-                "reference": "tags/5.25.3"
+                "reference": "tags/5.25.4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/lightbox-photoswipe.5.25.3.zip"
+                "url": "https://downloads.wordpress.org/plugin/lightbox-photoswipe.5.25.4.zip"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"
@@ -229,5 +228,5 @@
     "prefer-lowest": false,
     "platform": {},
     "platform-dev": {},
-    "plugin-api-version": "2.11.0"
+    "plugin-api-version": "2.9.0"
 }
