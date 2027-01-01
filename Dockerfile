@@ -11,7 +11,7 @@ ADD --checksum=sha256:b545c691a04644d8e938a24d6995881ec9a7bf256a2078502f7f258cd9
 RUN unzip -q /tmp/mcp.zip -d wp-content/plugins/
 
 # --- runtime
-FROM wordpress:7.1.5-php8.5-apache@sha256:d06359ad3dd77b89e3f49f4ab633222b5367a81d63d4bdf02013b94442147674
+FROM wordpress:7.2.0-php8.5-apache@sha256:3c32072a5633d6bb7ecaa3ed81f55c340c591523ea72622e53a1c8ab9b4f0f07
 
 # Security updates newer than the base image; drop the compiler toolchain the
 # php image keeps for docker-php-ext-install and ghostscript (only used for PDF
